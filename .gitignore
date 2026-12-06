@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Local environment files; examples must never contain credentials.
+.env
+.env.*
+!.env.example
